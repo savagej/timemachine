@@ -8,8 +8,8 @@ import random
 import time
 from colorama import Fore, Style
 
-from .effects import display_banner, show_help, spinner, crystal_pulse, slow_print
-from .responses import get_fallback_response
+from timecrystal.effects import display_banner, show_help, spinner, crystal_pulse, slow_print
+from timecrystal.responses import get_fallback_response
 
 
 def main():
